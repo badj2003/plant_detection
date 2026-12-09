@@ -1,0 +1,16 @@
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/plantnet_300K/
+/plantnet_300K_small/
+/plantnet300K_yolo/
+/plantnet_300K_yolo/
+/runs/
+/image*.png
+*.pt
+/.vscode/
+.env
+.env.*
+/Ultralytics/
