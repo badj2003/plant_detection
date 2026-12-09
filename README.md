@@ -33,4 +33,4 @@ Replace the example path with your own image. Predictions are saved to `runs/det
 .\.venv\Scripts\python.exe predict.py --source "path\to\image.jpg" --device cpu
 ```
 
-After cloning the repository, train a model first or use `--model` to point to an existing weights file. Git excludes local datasets, sample images in the project root, model weights, and run outputs.
+Use `--model` to select a different weights file. The repository includes sample images, model weights, and training outputs. The dataset download and preparation instructions above describe how to recreate the training data locally.

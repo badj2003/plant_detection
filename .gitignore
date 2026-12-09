@@ -7,10 +7,9 @@ __pycache__/
 /plantnet_300K_small/
 /plantnet300K_yolo/
 /plantnet_300K_yolo/
-/runs/
-/image*.png
-*.pt
 /.vscode/
 .env
 .env.*
 /Ultralytics/
+/runs/config_check/
+*.cache
